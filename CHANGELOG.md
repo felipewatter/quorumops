@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## [1.0.1] - 2026-11-30
+
+- Atualiza actions/checkout e actions/setup-node após aprovação da matriz Node 22/24.
+- Mantém a versão do manifesto, lockfile e CLI sincronizada; publicação condicionada ao CI e ao SHA atual da main.
+
+
 ## [1.0.0] - 2026-11-09 (candidato local; release remoto pendente)
 
 - Primeira implementação do gate local com planos efêmeros e vinculação de política por SHA-256.

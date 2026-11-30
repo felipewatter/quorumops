@@ -33,7 +33,7 @@ function requireArgs(a, fields) { for (const f of fields) if (!a[f]) throw new E
 async function main() {
   const [command,...rest]=process.argv.slice(2);
   if (!command || command === '--help' || command === 'help') {process.stdout.write(help);return;}
-  if (command === '--version') {console.log('1.0.0');return;}
+  if (command === '--version') {console.log('1.0.1');return;}
   const a=args(rest);
   let result;
   if (command === 'keygen') {

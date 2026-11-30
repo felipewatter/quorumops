@@ -1,6 +1,6 @@
 {
   "name": "quorumops",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "type": "module",
   "description": "Cryptographic two-person control and replay-safe execution gate for local IT runbooks",
