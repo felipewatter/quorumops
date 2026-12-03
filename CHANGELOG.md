@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## [1.0.2] - 2026-12-03
+
+- Atualiza a documentação de publicação e o texto de ajuda da CLI.
+- Sincroniza a versão do manifesto, lockfile e CLI; sem alteração funcional.
+
 ## [1.0.1] - 2026-11-30
 
 - Atualiza actions/checkout e actions/setup-node após aprovação da matriz Node 22/24.

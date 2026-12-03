@@ -3,7 +3,7 @@ import { promises as fs } from 'node:fs';
 import { generateKeys, preparePlan, createApproval, verifyApprovals, readJSON, writeJSONNew, digest } from './core.mjs';
 import { runWorkflow, verifyReceipt } from './workflow.mjs';
 
-const help = `QuorumOps v1.0.0 — aprovações Ed25519 e runbooks locais
+const help = `QuorumOps v1.0.2 — aprovações Ed25519 e runbooks locais
 
 Uso:
   quorumops keygen --id alice --out keys
@@ -33,7 +33,7 @@ function requireArgs(a, fields) { for (const f of fields) if (!a[f]) throw new E
 async function main() {
   const [command,...rest]=process.argv.slice(2);
   if (!command || command === '--help' || command === 'help') {process.stdout.write(help);return;}
-  if (command === '--version') {console.log('1.0.1');return;}
+  if (command === '--version') {console.log('1.0.2');return;}
   const a=args(rest);
   let result;
   if (command === 'keygen') {

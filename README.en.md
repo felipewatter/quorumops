@@ -30,6 +30,6 @@ node src/cli.mjs run --plan demo/plan.json --policy demo/policy.json --approval 
 
 ## CI and release
 
-`npm run syntax && npm test && npm run smoke` checks the current local version. GitHub Actions is configured for Ubuntu and Windows on Node.js 22/24. A push to the `main` branch of `felipewatter/quorumops` triggers a release only if the entire CI matrix succeeds, the commit remains the branch tip, and that package version has not been released. No CI or release is claimed to have run before actual publication.
+`npm run syntax && npm test && npm run smoke` checks the current local version. GitHub Actions is configured for Ubuntu and Windows on Node.js 22/24. A push to the `main` branch of `felipewatter/quorumops` triggers a release only if the entire CI matrix succeeds, the commit remains the branch tip, and that package version has not been released. See the CI badge and GitHub releases for the current published status.
 
 **License:** MIT · **Author:** [Felipe Silva](https://github.com/felipewatter).

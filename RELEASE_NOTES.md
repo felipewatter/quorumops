@@ -1,5 +1,5 @@
-# QuorumOps v1.0.1
+# QuorumOps v1.0.2
 
-Versão de manutenção: atualização da infraestrutura GitHub Actions (checkout e setup-node) e sincronização da versão do manifesto, lockfile e CLI. Nenhuma alteração no modelo de aprovação ou na execução de runbooks.
+Release de manutenção: documentação de publicação atualizada e versão da CLI, manifesto e lockfile sincronizadas. Sem alteração no modelo de aprovação ou na execução de runbooks.
 
-A publicação exige aprovação da matriz Node.js 22/24 em Ubuntu e Windows, smoke test, testes de segurança e inspeção do pacote. Artefatos apontam para o commit testado e incluem SHA-256.
+Publicação condicionada à matriz de CI e à confirmação do SHA atual da main, com ZIP fonte e checksum SHA-256.
