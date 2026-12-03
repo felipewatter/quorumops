@@ -11,13 +11,13 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Zero Runtime Dependencies](https://img.shields.io/badge/dependencies-runtime%200-informational.svg)
 
-**Projeto de portfólio em segurança e gestão operacional de TI** · [Felipe Silva](https://github.com/felipewatter) · **Versão proposta:** `v1.0.0`
+**Projeto de portfólio em segurança e gestão operacional de TI** · [Felipe Silva](https://github.com/felipewatter) · **Versão:** [release atual](https://github.com/felipewatter/quorumops/releases/latest)
 
 [Arquitetura](docs/ARCHITECTURE.md) · [Modelo de ameaças](docs/THREAT_MODEL.md) · [Catálogo de segurança](docs/SECURITY_CONTROLS.md) · [Versão em inglês](README.en.md)
 
 </div>
 
-> **Status de lançamento:** implementação local testada. O selo CI e o release remoto passam a refletir execuções reais somente após o código ser enviado ao GitHub e o workflow ser concluído. Este projeto é experimental e **não substitui** um ITSM, PAM, HSM, sandbox nem um controle de acesso ao sistema operacional.
+> **Status de lançamento:** repositório público com CI e releases disponíveis no GitHub. Consulte o selo CI e o histórico de releases para o estado atual. Este projeto é experimental e **não substitui** um ITSM, PAM, HSM, sandbox nem um controle de acesso ao sistema operacional.
 
 ## Sumário
 
@@ -111,7 +111,7 @@ npm test
 npm run smoke
 ```
 
-> **O clone funcionará depois que o repositório for criado e publicado.** Antes da publicação, utilize o ZIP de origem fornecido junto com o projeto. `npm ci` utiliza `package-lock.json` e não precisa instalar pacotes de runtime.
+> O repositório está publicado; também é possível obter o ZIP de origem na página de releases. `npm ci` utiliza `package-lock.json` e não precisa instalar pacotes de runtime.
 
 Para instalar o comando globalmente a partir da cópia local:
 
@@ -284,7 +284,7 @@ npm pack --dry-run
 
 O workflow [`ci.yml`](.github/workflows/ci.yml) prepara uma matriz de **Ubuntu e Windows** com **Node.js 22 e 24**, executa verificação sintática, testes unitários e adversariais, smoke de ponta a ponta e inspeção do empacotamento. PRs têm permissões de leitura e **não** criam release.
 
-**Publicação automatizada:** ao receber um push na branch `main` de `felipewatter/quorumops`, o job `release` espera todos os testes terminarem com sucesso. Se `main` continuar apontando para o commit testado e a versão ainda não tiver release, cria a tag/release `v1.0.0` a partir do `package.json`, anexa o ZIP dos arquivos rastreados pelo Git e o checksum `.sha256`.
+**Publicação automatizada:** ao receber um push na branch `main` de `felipewatter/quorumops`, o job `release` espera todos os testes terminarem com sucesso. Se `main` continuar apontando para o commit testado e a versão ainda não tiver release, cria a tag/release correspondente à versão de `package.json`, anexa o ZIP dos arquivos rastreados pelo Git e o checksum `.sha256`.
 
 - Não há promessa de CI remoto antes de um run real.
 - O release é idempotente por versão; novas versões exigem atualizar `package.json`, `package-lock.json` e `RELEASE_NOTES.md`.
